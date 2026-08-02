@@ -1,1 +1,1 @@
-# PersonalAI
+# Personal AI
